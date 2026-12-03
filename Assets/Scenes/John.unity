@@ -594,6 +594,9 @@ MonoBehaviour:
   player: {fileID: 172666908}
   offset: {x: 0, y: 3, z: -15}
   followSpeed: 8
+  mouseSensitivity: 50
+  minPitch: -60
+  maxPitch: 75
 --- !u!114 &1172797086
 MonoBehaviour:
   m_ObjectHideFlags: 0
