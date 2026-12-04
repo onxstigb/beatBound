@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8428530599785705264}
   - component: {fileID: 4547661730921398552}
   - component: {fileID: 6613496975645814034}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: RhythmPlatform2
   m_TagString: Platform
   m_Icon: {fileID: 0}
@@ -68,7 +68,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: a69bfaaacdc04774e92704b7fee1844a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
