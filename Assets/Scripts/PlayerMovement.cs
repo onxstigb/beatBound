@@ -89,6 +89,10 @@ public class PlayerMovement : MonoBehaviour
             collision.gameObject.SetActive(false);
 
         }
+        if(collision.gameObject.CompareTag("DashingEnemy"))
+        {
+            Respawn();
+        }
     }
 
 void Respawn()
