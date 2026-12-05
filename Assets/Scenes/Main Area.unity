@@ -591,7 +591,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6613496975645814034, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: pulseAmount
-      value: 1
+      value: 1.15
       objectReference: {fileID: 0}
     - target: {fileID: 6613496975645814034, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: startActive
@@ -747,7 +747,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6613496975645814034, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: pulseAmount
-      value: 1
+      value: 1.15
       objectReference: {fileID: 0}
     - target: {fileID: 8428530599785705264, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -7630,6 +7630,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8428530599785705264, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8428530599785705264, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a69bfaaacdc04774e92704b7fee1844a, type: 2}
@@ -9720,7 +9724,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1244191661}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -11188,6 +11192,10 @@ PrefabInstance:
     - target: {fileID: 6613496975645814034, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: startActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8428530599785705264, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8428530599785705264, guid: ea06cd214214a5b419358f237d6ac740, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
