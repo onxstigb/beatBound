@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: d51edd34db99146468c558bc584d2f6c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Credits Page no Screen_163
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 73
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9eb6c450d1f704cbe79a37d0b4954b
+      internalID: 532855139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Credits Page no Screen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2006
+        height: 919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9598c3317c59e846aaf978cc110069d
+      internalID: 1491641450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 78cce419db428834e9c7f046bb2a7178
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Credits Page no Screen_0: 1491641450
+      Credits Page no Screen_1: -1007545497
+      Credits Page no Screen_10: 1232507933
+      Credits Page no Screen_100: 19818291
+      Credits Page no Screen_101: 181941572
+      Credits Page no Screen_102: 339489544
+      Credits Page no Screen_103: -1258559228
+      Credits Page no Screen_104: 2020424609
+      Credits Page no Screen_105: -797107583
+      Credits Page no Screen_106: 284202830
+      Credits Page no Screen_107: -181482021
+      Credits Page no Screen_108: 573908021
+      Credits Page no Screen_109: -807765179
+      Credits Page no Screen_11: -1027713072
+      Credits Page no Screen_110: 222628247
+      Credits Page no Screen_111: 899601004
+      Credits Page no Screen_112: -1928105187
+      Credits Page no Screen_113: -2087815815
+      Credits Page no Screen_114: -1101869264
+      Credits Page no Screen_115: -723649250
+      Credits Page no Screen_116: 112781473
+      Credits Page no Screen_117: -1927430234
+      Credits Page no Screen_118: -1186030340
+      Credits Page no Screen_119: -1961303645
+      Credits Page no Screen_12: 1288702210
+      Credits Page no Screen_120: -1810433989
+      Credits Page no Screen_121: -1210262802
+      Credits Page no Screen_122: 139283435
+      Credits Page no Screen_123: -580056448
+      Credits Page no Screen_124: 1277120037
+      Credits Page no Screen_125: 1325352514
+      Credits Page no Screen_126: -657784279
+      Credits Page no Screen_127: -291007736
+      Credits Page no Screen_128: 1294689247
+      Credits Page no Screen_129: 278565058
+      Credits Page no Screen_13: 1978979256
+      Credits Page no Screen_130: 1883559123
+      Credits Page no Screen_131: 474671287
+      Credits Page no Screen_132: 1446952065
+      Credits Page no Screen_133: -1179247845
+      Credits Page no Screen_134: -1541183351
+      Credits Page no Screen_135: -301187679
+      Credits Page no Screen_136: -901725854
+      Credits Page no Screen_137: -496175987
+      Credits Page no Screen_138: -1815839670
+      Credits Page no Screen_139: -491625676
+      Credits Page no Screen_14: 1026314679
+      Credits Page no Screen_140: 1077806463
+      Credits Page no Screen_141: 1506861363
+      Credits Page no Screen_142: 612011957
+      Credits Page no Screen_143: 971615224
+      Credits Page no Screen_144: 830231834
+      Credits Page no Screen_145: 1832497408
+      Credits Page no Screen_146: -1140018255
+      Credits Page no Screen_147: 624748228
+      Credits Page no Screen_148: 508633451
+      Credits Page no Screen_149: 981108032
+      Credits Page no Screen_15: -1694135241
+      Credits Page no Screen_150: -1371268720
+      Credits Page no Screen_151: -1002512862
+      Credits Page no Screen_152: 1775831246
+      Credits Page no Screen_153: 1462829245
+      Credits Page no Screen_154: -864663399
+      Credits Page no Screen_155: -541502923
+      Credits Page no Screen_156: 1432844897
+      Credits Page no Screen_157: 699639502
+      Credits Page no Screen_158: -1009872174
+      Credits Page no Screen_159: 1802161424
+      Credits Page no Screen_16: 1699096881
+      Credits Page no Screen_160: 1196499798
+      Credits Page no Screen_161: 585153366
+      Credits Page no Screen_162: 966847667
+      Credits Page no Screen_163: 532855139
+      Credits Page no Screen_164: 1149453140
+      Credits Page no Screen_165: -1565003426
+      Credits Page no Screen_166: -1449145435
+      Credits Page no Screen_167: 753076874
+      Credits Page no Screen_168: -1379067942
+      Credits Page no Screen_169: 1595318985
+      Credits Page no Screen_17: 2052511062
+      Credits Page no Screen_170: 1845860823
+      Credits Page no Screen_171: 1931831379
+      Credits Page no Screen_172: 1608870207
+      Credits Page no Screen_173: -918932635
+      Credits Page no Screen_174: -1806011496
+      Credits Page no Screen_18: -666501226
+      Credits Page no Screen_19: -2028562424
+      Credits Page no Screen_2: 833196193
+      Credits Page no Screen_20: -1024222090
+      Credits Page no Screen_21: 1583142680
+      Credits Page no Screen_22: 641445197
+      Credits Page no Screen_23: 1094224545
+      Credits Page no Screen_24: 1608994436
+      Credits Page no Screen_25: 1494875592
+      Credits Page no Screen_26: -1127173759
+      Credits Page no Screen_27: -721217088
+      Credits Page no Screen_28: 775919963
+      Credits Page no Screen_29: 873399398
+      Credits Page no Screen_3: 984420700
+      Credits Page no Screen_30: 1989960977
+      Credits Page no Screen_31: 1881574968
+      Credits Page no Screen_32: -1556516674
+      Credits Page no Screen_33: -157908479
+      Credits Page no Screen_34: -247896244
+      Credits Page no Screen_35: 203421486
+      Credits Page no Screen_36: 1067621923
+      Credits Page no Screen_37: -1545945605
+      Credits Page no Screen_38: 2008903747
+      Credits Page no Screen_39: -203251795
+      Credits Page no Screen_4: -1325257917
+      Credits Page no Screen_40: 34016269
+      Credits Page no Screen_41: -688690556
+      Credits Page no Screen_42: -1820802470
+      Credits Page no Screen_43: -583138164
+      Credits Page no Screen_44: -2014332208
+      Credits Page no Screen_45: -527218796
+      Credits Page no Screen_46: 1055469710
+      Credits Page no Screen_47: 820651717
+      Credits Page no Screen_48: 128276498
+      Credits Page no Screen_49: -738619362
+      Credits Page no Screen_5: -1978412455
+      Credits Page no Screen_50: 2016566702
+      Credits Page no Screen_51: -207627124
+      Credits Page no Screen_52: 988637533
+      Credits Page no Screen_53: 2085520345
+      Credits Page no Screen_54: 463037080
+      Credits Page no Screen_55: 1006099420
+      Credits Page no Screen_56: 1456049457
+      Credits Page no Screen_57: 1448487977
+      Credits Page no Screen_58: 754763505
+      Credits Page no Screen_59: 1153204828
+      Credits Page no Screen_6: 451781023
+      Credits Page no Screen_60: -735459598
+      Credits Page no Screen_61: -682083207
+      Credits Page no Screen_62: -1783227217
+      Credits Page no Screen_63: -62055796
+      Credits Page no Screen_64: -1203749172
+      Credits Page no Screen_65: 320803927
+      Credits Page no Screen_66: 1391190056
+      Credits Page no Screen_67: -786042135
+      Credits Page no Screen_68: -234577955
+      Credits Page no Screen_69: -762079939
+      Credits Page no Screen_7: 1491630667
+      Credits Page no Screen_70: 558145626
+      Credits Page no Screen_71: 149163194
+      Credits Page no Screen_72: 974069120
+      Credits Page no Screen_73: -471692507
+      Credits Page no Screen_74: -990912993
+      Credits Page no Screen_75: 1195102061
+      Credits Page no Screen_76: 1186703449
+      Credits Page no Screen_77: -2008744814
+      Credits Page no Screen_78: 484239070
+      Credits Page no Screen_79: 278627551
+      Credits Page no Screen_8: -1472292571
+      Credits Page no Screen_80: -48253557
+      Credits Page no Screen_81: -587907654
+      Credits Page no Screen_82: -1615319775
+      Credits Page no Screen_83: 1639203716
+      Credits Page no Screen_84: -1788146208
+      Credits Page no Screen_85: 284307336
+      Credits Page no Screen_86: 973519649
+      Credits Page no Screen_87: -665590159
+      Credits Page no Screen_88: -762046612
+      Credits Page no Screen_89: -1408050900
+      Credits Page no Screen_9: 1676449905
+      Credits Page no Screen_90: -171398990
+      Credits Page no Screen_91: 768163230
+      Credits Page no Screen_92: -1306406954
+      Credits Page no Screen_93: 1117476209
+      Credits Page no Screen_94: -1785601216
+      Credits Page no Screen_95: 846507753
+      Credits Page no Screen_96: 1420569947
+      Credits Page no Screen_97: -10435338
+      Credits Page no Screen_98: 229374442
+      Credits Page no Screen_99: -1158268599
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
