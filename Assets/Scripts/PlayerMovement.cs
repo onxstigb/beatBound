@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -16,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody rb;
     private bool isGrounded;
 
+ 
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -23,7 +25,13 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        Vector2 input = Vector2.zero;
+        if (Keyboard.current.yKey.isPressed)
+        {
+            Cursor.lockState = CursorLockMode.None;
+            SceneManager.LoadSceneAsync("Husniya");
+        }
+    
+    Vector2 input = Vector2.zero;
 
         if (Keyboard.current != null)
         {
