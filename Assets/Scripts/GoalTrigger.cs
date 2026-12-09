@@ -1,9 +1,11 @@
+using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class GoalTrigger : MonoBehaviour
 {
     public GameObject levelCompleteText;
     public AudioSource musicSource;
+    public GameObject Player;
 
     private bool levelComplete = false;
 
@@ -12,6 +14,7 @@ public class GoalTrigger : MonoBehaviour
         if (other.CompareTag("Player") && !levelComplete)
         {
             levelComplete = true;
+
 
             if (levelCompleteText != null)
             {
@@ -22,6 +25,7 @@ public class GoalTrigger : MonoBehaviour
             {
                 musicSource.Stop();
             }
+            Destroy(Player);
 
             Debug.Log("LEVEL COMPLETE!");
         }
