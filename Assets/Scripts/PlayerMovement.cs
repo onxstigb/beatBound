@@ -23,10 +23,15 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody>();
     }
 
+    private Vector3 movement;
     void Update()
     {
-    
-    Vector2 input = Vector2.zero;
+        if (Keyboard.current != null && Keyboard.current.yKey.wasPressedThisFrame && SceneManager.GetActiveScene().name != "Husniya")
+        {
+            Cursor.lockState = CursorLockMode.None;
+            SceneManager.LoadSceneAsync("Husniya");
+        }
+        Vector2 input = Vector2.zero;
 
         if (Keyboard.current != null)
         {
@@ -43,12 +48,8 @@ public class PlayerMovement : MonoBehaviour
                 input.x -= 1;
         }
 
-        Vector3 movement = new Vector3(input.x, 0f, input.y).normalized;
+        movement = new Vector3(input.x, 0f, input.y).normalized;
 
-        Vector3 velocity = rb.linearVelocity;
-        velocity.x = movement.x * moveSpeed;
-        velocity.z = movement.z * moveSpeed;
-        rb.linearVelocity = velocity;
 
         if (movement.magnitude > 0.1f)
         {
@@ -63,6 +64,7 @@ public class PlayerMovement : MonoBehaviour
 
         if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame && isGrounded)
         {
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
 
             isGrounded = false;
@@ -74,18 +76,36 @@ public class PlayerMovement : MonoBehaviour
         }
     }
     public float gravityMulitiplier = 2.5f;
+    
 
     private void FixedUpdate()
     {
+        Vector3 velocity = rb.linearVelocity;
+        velocity.x = movement.x * moveSpeed;
+        velocity.z = movement.z * moveSpeed;
+        rb.linearVelocity = velocity;
+
         rb.AddForce(Physics.gravity * (gravityMulitiplier - 1f), ForceMode.Acceleration);
+
+        isGrounded = false;
     }
-    void OnCollisionEnter(Collision collision)
+    private void OnCollisionStay(Collision collision)
     {
         if (collision.gameObject.CompareTag("Platform"))
         {
-            isGrounded = true;
+            foreach (ContactPoint contact in collision.contacts)
+            {
+                if (contact.normal.y > 0.5f)
+                {
+                    isGrounded = true;
+                    break;
+                }
+            }
         }
 
+
+    }
+    private void OnCollisionEnter(Collision collision) {
         if (collision.gameObject.CompareTag("EnemyBullet"))
         {
             Respawn();
