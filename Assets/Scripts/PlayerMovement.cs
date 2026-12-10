@@ -25,11 +25,6 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.yKey.isPressed)
-        {
-            Cursor.lockState = CursorLockMode.None;
-            SceneManager.LoadSceneAsync("Husniya");
-        }
     
     Vector2 input = Vector2.zero;
 

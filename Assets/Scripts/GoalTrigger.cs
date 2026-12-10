@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GoalTrigger : MonoBehaviour
 {
@@ -13,6 +14,7 @@ public class GoalTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player") && !levelComplete)
         {
+            //Invoke(nameof(MyDelayFunction), 3.0f);
             levelComplete = true;
 
 
@@ -26,6 +28,10 @@ public class GoalTrigger : MonoBehaviour
                 musicSource.Stop();
             }
             Destroy(Player);
+            
+                Cursor.lockState = CursorLockMode.None;
+                SceneManager.LoadSceneAsync("Husniya");
+            
 
             Debug.Log("LEVEL COMPLETE!");
         }
