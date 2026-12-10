@@ -24,11 +24,14 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private Vector3 movement;
+    private bool isLoading = false;
     void Update()
     {
-        if (Keyboard.current != null && Keyboard.current.yKey.wasPressedThisFrame && SceneManager.GetActiveScene().name != "Husniya")
+        if (!isLoading && Keyboard.current != null && Keyboard.current.yKey.wasPressedThisFrame && SceneManager.GetActiveScene().name != "Husniya")
         {
+            isLoading = true;
             Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
             SceneManager.LoadSceneAsync("Husniya");
         }
         Vector2 input = Vector2.zero;

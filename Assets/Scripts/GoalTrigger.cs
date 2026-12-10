@@ -27,7 +27,7 @@ public class GoalTrigger : MonoBehaviour
             {
                 musicSource.Stop();
             }
-            Destroy(Player);
+            //Destroy(Player);
             
                 Cursor.lockState = CursorLockMode.None;
                 SceneManager.LoadSceneAsync("Husniya");
