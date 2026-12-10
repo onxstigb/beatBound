@@ -12,11 +12,11 @@ EditorBuildSettings:
     path: Assets/Scenes/MainArea.unity
     guid: c378cbe91e2017b4ea2974e49c5a1de1
   - enabled: 1
-    path: Assets/Scenes/Main Area.unity
-    guid: 25c4ae2722aa91e47aa1ce96fa20a945
-  - enabled: 1
     path: Assets/Scenes/Husniya.unity
     guid: fe4e01bf92c78dc40a50963636a21490
+  - enabled: 1
+    path: Assets/Scenes/Main Area.unity
+    guid: 25c4ae2722aa91e47aa1ce96fa20a945
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
