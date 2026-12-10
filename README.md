@@ -82,3 +82,6 @@ To open the project:
 - Open the project using Unity 6000.3.25f1.
 - Open `Assets/Scenes/Main Area.unity`.
 - Press Play to run the level.
+
+## Itch.io Page
+https://beautyhanna.itch.io/beatbound
